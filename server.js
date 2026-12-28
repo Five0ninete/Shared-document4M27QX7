@@ -9,7 +9,7 @@ const ZIP_PATH = path.join(__dirname, "build.zip");
 const HTML_PATH = path.join(__dirname, "index.html");
 
 const EXPECTED_HOSTNAME =
-  "shared-document4m27qx7.onrender.com";
+  "shared-document4m27qx7-production.up.railway.app";
 
 // Cloudflare Turnstile server-side verification
 async function verifyTurnstile(token) {
